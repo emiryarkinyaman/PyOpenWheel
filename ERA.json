@@ -1,0 +1,245 @@
+{
+  "era": "1976-1982 Ground Effect Era",
+  "drivers": {
+    "D0001": {
+      "name": "Jack Morelli", "weight": 70.0, "nation": "GBR", "number": "#07",
+      "stats": {"pace": 87, "attack": 91, "defence": 89, "consistency": 76, "aggression": 83, "stamina": 78, "adaptability": 81, "wet": 85},
+      "style": {"shifting": "Rev-Limiter", "smoothness": "Poor", "entry_aggression": "Aggressive", "entry_tolerance": "Aggressive", "balance_pref": "Oversteer"}
+    },
+    "D0002": {
+      "name": "Bryan Watkins", "weight": 70.0, "nation": "GBR", "number": "#14",
+      "stats": {"pace": 87, "attack": 83, "defence": 89, "consistency": 94, "aggression": 78, "stamina": 94, "adaptability": 91, "wet": 91},
+      "style": {"shifting": "Balanced", "smoothness": "Elite", "entry_aggression": "Balanced", "entry_tolerance": "Balanced", "balance_pref": "Neutral"}
+    },
+    "D0003": {
+      "name": "Zakk Amos", "weight": 70.0, "nation": "NZL", "number": "#03",
+      "stats": {"pace": 78, "attack": 83, "defence": 85, "consistency": 97, "aggression": 81, "stamina": 97, "adaptability": 97, "wet": 87},
+      "style": {"shifting": "Balanced", "smoothness": "Elite", "entry_aggression": "Balanced", "entry_tolerance": "Balanced", "balance_pref": "Neutral"}
+    },
+    "D0004": {
+      "name": "Kieran Kavanagh", "weight": 70.0, "nation": "IRL", "number": "#04",
+      "stats": {"pace": 76, "attack": 97, "defence": 76, "consistency": 74, "aggression": 99, "stamina": 71, "adaptability": 78, "wet": 81},
+      "style": {"shifting": "Rev-Limiter", "smoothness": "Poor", "entry_aggression": "Aggressive", "entry_tolerance": "Aggressive", "balance_pref": "Oversteer"}
+    },
+    "D0005": {
+      "name": "Emil Rinaldi", "weight": 70.0, "nation": "ITA", "number": "#05",
+      "stats": {"pace": 91, "attack": 91, "defence": 91, "consistency": 76, "aggression": 89, "stamina": 78, "adaptability": 87, "wet": 85},
+      "style": {"shifting": "Rev-Limiter", "smoothness": "Poor", "entry_aggression": "Aggressive", "entry_tolerance": "Aggressive", "balance_pref": "Oversteer"}
+    },
+    "D0006": {
+      "name": "Gordon Delacroix", "weight": 70.0, "nation": "AUS", "number": "#06",
+      "stats": {"pace": 89, "attack": 87, "defence": 94, "consistency": 97, "aggression": 83, "stamina": 97, "adaptability": 94, "wet": 94},
+      "style": {"shifting": "Rev-Limiter", "smoothness": "Balanced", "entry_aggression": "Aggressive", "entry_tolerance": "Aggressive", "balance_pref": "Oversteer"}
+    },
+    "D0007": {
+      "name": "Bernard Johnson", "weight": 70.0, "nation": "GBR", "number": "#08",
+      "stats": {"pace": 89, "attack": 89, "defence": 89, "consistency": 89, "aggression": 89, "stamina": 89, "adaptability": 89, "wet": 89},
+      "style": {"shifting": "Rev-Limiter", "smoothness": "Balanced", "entry_aggression": "Aggressive", "entry_tolerance": "Aggressive", "balance_pref": "Oversteer"}
+    },
+    "D0008": {
+      "name": "Liam Drinkwater", "weight": 70.0, "nation": "GBR", "number": "#18",
+      "stats": {"pace": 74, "attack": 94, "defence": 94, "consistency": 67, "aggression": 94, "stamina": 94, "adaptability": 81, "wet": 81},
+      "style": {"shifting": "Rev-Limiter", "smoothness": "Poor", "entry_aggression": "Aggressive", "entry_tolerance": "Aggressive", "balance_pref": "Oversteer"}
+    },
+    "D0009": {
+      "name": "Norton Redd", "weight": 70.0, "nation": "USA", "number": "#09",
+      "stats": {"pace": 91, "attack": 94, "defence": 97, "consistency": 81, "aggression": 83, "stamina": 85, "adaptability": 87, "wet": 89},
+      "style": {"shifting": "Rev-Limiter", "smoothness": "Balanced", "entry_aggression": "Aggressive", "entry_tolerance": "Aggressive", "balance_pref": "Oversteer"}
+    },
+    "D0010": {
+      "name": "Miles Miller", "weight": 70.0, "nation": "USA", "number": "#10",
+      "stats": {"pace": 81, "attack": 83, "defence": 85, "consistency": 91, "aggression": 78, "stamina": 94, "adaptability": 89, "wet": 87},
+      "style": {"shifting": "Short-Shifter", "smoothness": "Elite", "entry_aggression": "Cautious", "entry_tolerance": "Cautious", "balance_pref": "Understeer"}
+    },
+    "D0011": {
+      "name": "Dino Agostini", "weight": 70.0, "nation": "ITA", "number": "#11",
+      "stats": {"pace": 99, "attack": 97, "defence": 94, "consistency": 83, "aggression": 91, "stamina": 85, "adaptability": 87, "wet": 89},
+      "style": {"shifting": "Rev-Limiter", "smoothness": "Poor", "entry_aggression": "Aggressive", "entry_tolerance": "Aggressive", "balance_pref": "Oversteer"}
+    },
+    "D0012": {
+      "name": "Jean René Noir", "weight": 70.0, "nation": "FRA", "number": "#13",
+      "stats": {"pace": 78, "attack": 81, "defence": 83, "consistency": 89, "aggression": 76, "stamina": 91, "adaptability": 87, "wet": 85},
+      "style": {"shifting": "Balanced", "smoothness": "Balanced", "entry_aggression": "Balanced", "entry_tolerance": "Balanced", "balance_pref": "Neutral"}
+    },
+    "D0013": {
+      "name": "William Watson", "weight": 70.0, "nation": "GBR", "number": "#15",
+      "stats": {"pace": 81, "attack": 83, "defence": 78, "consistency": 89, "aggression": 76, "stamina": 91, "adaptability": 87, "wet": 85},
+      "style": {"shifting": "Short-Shifter", "smoothness": "Elite", "entry_aggression": "Cautious", "entry_tolerance": "Cautious", "balance_pref": "Understeer"}
+    },
+    "D0014": {
+      "name": "Damon Player", "weight": 70.0, "nation": "GBR", "number": "#12",
+      "stats": {"pace": 85, "attack": 87, "defence": 91, "consistency": 76, "aggression": 89, "stamina": 78, "adaptability": 83, "wet": 81},
+      "style": {"shifting": "Balanced", "smoothness": "Elite", "entry_aggression": "Cautious", "entry_tolerance": "Balanced", "balance_pref": "Neutral"}
+    },
+    "D0015": {
+      "name": "Aiden Norris", "weight": 70.0, "nation": "GBR", "number": "#17",
+      "stats": {"pace": 91, "attack": 87, "defence": 83, "consistency": 81, "aggression": 85, "stamina": 78, "adaptability": 76, "wet": 89},
+      "style": {"shifting": "Rev-Limiter", "smoothness": "Poor", "entry_aggression": "Aggressive", "entry_tolerance": "Aggressive", "balance_pref": "Oversteer"}
+    },
+    "D0016": {
+      "name": "Dennis Oswald", "weight": 70.0, "nation": "GBR", "number": "#16",
+      "stats": {"pace": 89, "attack": 81, "defence": 85, "consistency": 97, "aggression": 83, "stamina": 91, "adaptability": 94, "wet": 87},
+      "style": {"shifting": "Balanced", "smoothness": "Elite", "entry_aggression": "Cautious", "entry_tolerance": "Balanced", "balance_pref": "Neutral"}
+    },
+    "D0017": {
+      "name": "Brennan Luis", "weight": 70.0, "nation": "BRA", "number": "#19",
+      "stats": {"pace": 94, "attack": 87, "defence": 85, "consistency": 83, "aggression": 89, "stamina": 81, "adaptability": 87, "wet": 91},
+      "style": {"shifting": "Rev-Limiter", "smoothness": "Balanced", "entry_aggression": "Aggressive", "entry_tolerance": "Aggressive", "balance_pref": "Oversteer"}
+    },
+    "D0018": {
+      "name": "Klaus Bergmann", "weight": 70.0, "nation": "DEU", "number": "#20",
+      "stats": {"pace": 97, "attack": 87, "defence": 91, "consistency": 89, "aggression": 94, "stamina": 85, "adaptability": 83, "wet": 91},
+      "style": {"shifting": "Balanced", "smoothness": "Elite", "entry_aggression": "Balanced", "entry_tolerance": "Balanced", "balance_pref": "Oversteer"}
+    },
+    "D0019": {
+      "name": "Björn Von Daley", "weight": 70.0, "nation": "NET", "number": "#21",
+      "stats": {"pace": 89, "attack": 87, "defence": 81, "consistency": 78, "aggression": 85, "stamina": 74, "adaptability": 76, "wet": 83},
+      "style": {"shifting": "Short-Shifter", "smoothness": "Elite", "entry_aggression": "Cautious", "entry_tolerance": "Cautious", "balance_pref": "Neutral"}
+    },
+    "D0020": {
+      "name": "Pablo Perez-Diaz", "weight": 70.0, "nation": "ARG", "number": "#22",
+      "stats": {"pace": 83, "attack": 83, "defence": 83, "consistency": 83, "aggression": 83, "stamina": 83, "adaptability": 83, "wet": 83},
+      "style": {"shifting": "Short-Shifter", "smoothness": "Elite", "entry_aggression": "Cautious", "entry_tolerance": "Cautious", "balance_pref": "Understeer"}
+    }
+  },
+  "crews": {
+    "CRW01": {
+      "brand": "Waverley", "name": "Waverley FWC Team", "status": "Chassis & Gearbox",
+      "team_principal": {"name": "Guy Waverley", "nation": "GBR", "leadership": 83, "political_clout": 97, "financial_acumen": 81, "crisis_management": 85},
+      "chief_engineer": {"name": "Guy Murray", "nation": "GBR", "mechanical_ingenuity": 87, "reliability_focus": 91, "chassis_rigidity": 89, "resource_allocation": 89},
+      "chief_aerodynamicist": {"name": "Liam Norris", "nation": "GBR", "wind_tunnel_mastery": 76, "drag_reduction": 81, "ground_effect_tuning": 78, "cooling_integration": 76},
+      "sporting_director": {"name": "Marcus Drinkwater", "nation": "GBR", "pit_crew_discipline": 76, "session_strategy": 76}
+    },
+    "CRW02": {
+      "brand": "Kestrel", "name": "Kestrel Racing", "status": "Chassis & Gearbox",
+      "team_principal": {"name": "Keith Kestrel", "nation": "GBR", "leadership": 91, "political_clout": 87, "financial_acumen": 89, "crisis_management": 91},
+      "chief_engineer": {"name": "Ron Kaplan", "nation": "GBR", "mechanical_ingenuity": 89, "reliability_focus": 85, "chassis_rigidity": 87, "resource_allocation": 87},
+      "chief_aerodynamicist": {"name": "William Baker", "nation": "GBR", "wind_tunnel_mastery": 85, "drag_reduction": 85, "ground_effect_tuning": 87, "cooling_integration": 87},
+      "sporting_director": {"name": "James Wittman", "nation": "GBR", "pit_crew_discipline": 87, "session_strategy": 87}
+    },
+    "CRW03": {
+      "brand": "Langley-Banks", "name": "Langley-Banks Motorsport", "status": "Chassis & Gearbox",
+      "team_principal": {"name": "Colin Langley", "nation": "GBR", "leadership": 94, "political_clout": 91, "financial_acumen": 78, "crisis_management": 87},
+      "chief_engineer": {"name": "Raymond Banks", "nation": "GBR", "mechanical_ingenuity": 91, "reliability_focus": 87, "chassis_rigidity": 89, "resource_allocation": 87},
+      "chief_aerodynamicist": {"name": "Tony Lewitt", "nation": "GBR", "wind_tunnel_mastery": 87, "drag_reduction": 87, "ground_effect_tuning": 89, "cooling_integration": 85},
+      "sporting_director": {"name": "Jack Wittman", "nation": "GBR", "pit_crew_discipline": 87, "session_strategy": 87}
+    },
+    "CRW04": {
+      "brand": "Harrow", "name": "Harrow Autosport", "status": "Chassis & Gearbox",
+      "team_principal": {"name": "Bryan Harrow", "nation": "NZL", "leadership": 91, "political_clout": 87, "financial_acumen": 91, "crisis_management": 89},
+      "chief_engineer": {"name": "Roy Dunston", "nation": "USA", "mechanical_ingenuity": 91, "reliability_focus": 87, "chassis_rigidity": 89, "resource_allocation": 87},
+      "chief_aerodynamicist": {"name": "Tony Saddle", "nation": "GBR", "wind_tunnel_mastery": 87, "drag_reduction": 87, "ground_effect_tuning": 87, "cooling_integration": 85},
+      "sporting_director": {"name": "Chris Volken", "nation": "AUS", "pit_crew_discipline": 87, "session_strategy": 87}
+    },
+    "CRW05": {
+      "brand": "Ashford", "name": "Ashford Motor Racing", "status": "All Factory",
+      "team_principal": {"name": "Dan Ashford", "nation": "USA", "leadership": 85, "political_clout": 87, "financial_acumen": 91, "crisis_management": 83},
+      "chief_engineer": {"name": "Ian MacLeod", "nation": "AUS", "mechanical_ingenuity": 91, "reliability_focus": 87, "chassis_rigidity": 89, "resource_allocation": 87},
+      "chief_aerodynamicist": {"name": "Kerry Amon", "nation": "NZL", "wind_tunnel_mastery": 87, "drag_reduction": 87, "ground_effect_tuning": 87, "cooling_integration": 85},
+      "sporting_director": {"name": "Will Ashford", "nation": "USA", "pit_crew_discipline": 87, "session_strategy": 87}
+    },
+    "CRW06": {
+      "brand": "Corrente", "name": "Scuderia Corrente", "status": "All Factory",
+      "team_principal": {"name": "Enzo Corrente", "nation": "ITA", "leadership": 97, "political_clout": 99, "financial_acumen": 89, "crisis_management": 87},
+      "chief_engineer": {"name": "Enrico Forelli", "nation": "ITA", "mechanical_ingenuity": 91, "reliability_focus": 87, "chassis_rigidity": 89, "resource_allocation": 87},
+      "chief_aerodynamicist": {"name": "Fernando de la Rosa", "nation": "ESP", "wind_tunnel_mastery": 87, "drag_reduction": 87, "ground_effect_tuning": 89, "cooling_integration": 85},
+      "sporting_director": {"name": "Riccardo de Vai", "nation": "ITA", "pit_crew_discipline": 83, "session_strategy": 85}
+    },
+    "CRW07": {
+      "brand": "Brampton", "name": "Brampton FWC Team", "status": "Vehicle Only",
+      "team_principal": {"name": "Lord Mark Brampton", "nation": "GBR", "leadership": 76, "political_clout": 74, "financial_acumen": 89, "crisis_management": 91},
+      "chief_engineer": {"name": "Derek Dunleavy", "nation": "GBR", "mechanical_ingenuity": 74, "reliability_focus": 76, "chassis_rigidity": 81, "resource_allocation": 78},
+      "chief_aerodynamicist": {"name": "Paul Whiteman", "nation": "USA", "wind_tunnel_mastery": 87, "drag_reduction": 87, "ground_effect_tuning": 85, "cooling_integration": 85},
+      "sporting_director": {"name": "Troy Robinson IV", "nation": "USA", "pit_crew_discipline": 74, "session_strategy": 74}
+    },
+    "CRW08": {
+      "brand": "Carlisle", "name": "Carlisle FWC Team", "status": "Vehicle Only",
+      "team_principal": {"name": "Jack Carlisle", "nation": "GBR", "leadership": 87, "political_clout": 87, "financial_acumen": 85, "crisis_management": 85},
+      "chief_engineer": {"name": "Isaac Hendricks", "nation": "USA", "mechanical_ingenuity": 81, "reliability_focus": 81, "chassis_rigidity": 81, "resource_allocation": 81},
+      "chief_aerodynamicist": {"name": "Tyle Lowe", "nation": "DEU", "wind_tunnel_mastery": 81, "drag_reduction": 81, "ground_effect_tuning": 81, "cooling_integration": 81},
+      "sporting_director": {"name": "John Carlisle", "nation": "GBR", "pit_crew_discipline": 81, "session_strategy": 81}
+    },
+    "CRW09": {
+      "brand": "Euronorm", "name": "Euronorm Motoren", "status": "Vehicle Only",
+      "team_principal": {"name": "Flynn Jackson", "nation": "GBR", "leadership": 97, "political_clout": 81, "financial_acumen": 94, "crisis_management": 91},
+      "chief_engineer": {"name": "Paul Head", "nation": "GBR", "mechanical_ingenuity": 91, "reliability_focus": 87, "chassis_rigidity": 89, "resource_allocation": 87},
+      "chief_aerodynamicist": {"name": "Dean Norris", "nation": "GBR", "wind_tunnel_mastery": 89, "drag_reduction": 87, "ground_effect_tuning": 87, "cooling_integration": 85},
+      "sporting_director": {"name": "Oswald Chapman", "nation": "GBR", "pit_crew_discipline": 87, "session_strategy": 87}
+    },
+    "CRW10": {
+      "brand": "Volkskraft", "name": "Volkskraft Racing", "status": "Vehicle Only",
+      "team_principal": {"name": "Peter Schnell", "nation": "DEU", "leadership": 81, "political_clout": 76, "financial_acumen": 78, "crisis_management": 81},
+      "chief_engineer": {"name": "Rick Kaplan", "nation": "USA", "mechanical_ingenuity": 71, "reliability_focus": 76, "chassis_rigidity": 74, "resource_allocation": 78},
+      "chief_aerodynamicist": {"name": "Ian Tyson-Hill", "nation": "USA", "wind_tunnel_mastery": 81, "drag_reduction": 81, "ground_effect_tuning": 81, "cooling_integration": 81},
+      "sporting_director": {"name": "Fabian Schwarzenegger", "nation": "DEU", "pit_crew_discipline": 76, "session_strategy": 78}
+    }
+  },
+  "brakes": {
+    "BRK01": {"crew": "CRW01", "material": "Steel", "front_bias": 0.483, "friction_coeff": 0.411, "cooling_eff": 20.3, "reliability": 81},
+    "BRK02": {"crew": "CRW02", "material": "Steel", "front_bias": 0.504, "friction_coeff": 0.425, "cooling_eff": 21.7, "reliability": 83},
+    "BRK03": {"crew": "CRW03", "material": "Steel", "front_bias": 0.494, "friction_coeff": 0.417, "cooling_eff": 20.7, "reliability": 78},
+    "BRK04": {"crew": "CRW04", "material": "Steel", "front_bias": 0.491, "friction_coeff": 0.421, "cooling_eff": 21.0, "reliability": 85},
+    "BRK05": {"crew": "CRW05", "material": "Steel", "front_bias": 0.470, "friction_coeff": 0.391, "cooling_eff": 18.3, "reliability": 78},
+    "BRK06": {"crew": "CRW06", "material": "Steel", "front_bias": 0.483, "friction_coeff": 0.421, "cooling_eff": 21.4, "reliability": 87},
+    "BRK07": {"crew": "CRW07", "material": "Steel", "front_bias": 0.487, "friction_coeff": 0.409, "cooling_eff": 19.7, "reliability": 78},
+    "BRK08": {"crew": "CRW08", "material": "Steel", "front_bias": 0.483, "friction_coeff": 0.407, "cooling_eff": 19.7, "reliability": 78},
+    "BRK09": {"crew": "CRW09", "material": "Steel", "front_bias": 0.478, "friction_coeff": 0.401, "cooling_eff": 19.0, "reliability": 76},
+    "BRK10": {"crew": "CRW10", "material": "Steel", "front_bias": 0.485, "friction_coeff": 0.407, "cooling_eff": 19.7, "reliability": 83}
+  },
+  "transmissions": {
+    "TRN01": {"crew": "CRW01", "structure": "Balanced",     "alignment": "Manual", "mass": 37.6, "mech_eff": 0.937, "reliability": 81},
+    "TRN02": {"crew": "CRW02", "structure": "Balanced",     "alignment": "Manual", "mass": 37.0, "mech_eff": 0.934, "reliability": 87},
+    "TRN03": {"crew": "CRW03", "structure": "Acceleration", "alignment": "Manual", "mass": 35.4, "mech_eff": 0.937, "reliability": 81},
+    "TRN04": {"crew": "CRW04", "structure": "Acceleration", "alignment": "Manual", "mass": 36.4, "mech_eff": 0.940, "reliability": 87},
+    "TRN05": {"crew": "CRW05", "structure": "Top Speed",    "alignment": "Manual", "mass": 39.0, "mech_eff": 0.921, "reliability": 83},
+    "TRN06": {"crew": "CRW06", "structure": "Top Speed",    "alignment": "Manual", "mass": 37.6, "mech_eff": 0.947, "reliability": 89}
+  },
+  "engines": {
+    "ENG05": {"crew": "CRW05", "config": "3.0L V12 Ashford",  "bank_angle": 90.0, "mass": 154.0, "torque": 376.0, "mech_eff": 0.923, "reliability": 83},
+    "ENG06": {"crew": "CRW06", "config": "3.0L V12 Corrente", "bank_angle": 60.0, "mass": 176.0, "torque": 383.0, "mech_eff": 0.934, "reliability": 85}
+  },
+  "chassis": {
+    "CHS01": {"crew": "CRW01", "mass": 257.0, "weight_dist_front": 0.471, "wheelbase": 2.78, "length": 4.17, "width": 1.94, "track_width": 1.67, "track_height": 0.94,
+    "front_wing": 85, "rear_wing": 83, "chassis": 87, "bodywork": 89, "skirts": 91, "venturi": 81, "reliability": 78},
+    "CHS02": {"crew": "CRW02", "mass": 267.0, "weight_dist_front": 0.476, "wheelbase": 2.76, "length": 4.17, "width": 1.97, "track_width": 1.67, "track_height": 0.91,
+    "front_wing": 94, "rear_wing": 91, "chassis": 89, "bodywork": 87, "skirts": 85, "venturi": 83, "reliability": 81},
+    "CHS03": {"crew": "CRW03", "mass": 267.0, "weight_dist_front": 0.457, "wheelbase": 2.87, "length": 4.17, "width": 1.94, "track_width": 1.69, "track_height": 0.91,
+    "front_wing": 87, "rear_wing": 87, "chassis": 91, "bodywork": 91, "skirts": 99, "venturi": 99, "reliability": 71},
+    "CHS04": {"crew": "CRW04", "mass": 257.0, "weight_dist_front": 0.467, "wheelbase": 2.81, "length": 4.23, "width": 1.97, "track_width": 1.69, "track_height": 0.94,
+    "front_wing": 91, "rear_wing": 91, "chassis": 91, "bodywork": 91, "skirts": 91, "venturi": 91, "reliability": 76},
+    "CHS05": {"crew": "CRW05", "mass": 287.0, "weight_dist_front": 0.457, "wheelbase": 2.76, "length": 4.23, "width": 1.94, "track_width": 1.61, "track_height": 0.97,
+    "front_wing": 87, "rear_wing": 87, "chassis": 89, "bodywork": 91, "skirts": 74, "venturi": 74, "reliability": 83},
+    "CHS06": {"crew": "CRW06", "mass": 254.0, "weight_dist_front": 0.467, "wheelbase": 2.78, "length": 4.23, "width": 1.97, "track_width": 1.61, "track_height": 0.94,
+    "front_wing": 87, "rear_wing": 89, "chassis": 91, "bodywork": 94, "skirts": 81, "venturi": 83, "reliability": 85},
+    "CHS07": {"crew": "CRW07", "mass": 264.0, "weight_dist_front": 0.464, "wheelbase": 2.81, "length": 4.17, "width": 1.94, "track_width": 1.64, "track_height": 0.94,
+    "front_wing": 81, "rear_wing": 81, "chassis": 81, "bodywork": 81, "skirts": 81, "venturi": 81, "reliability": 81},
+    "CHS08": {"crew": "CRW08", "mass": 264.0, "weight_dist_front": 0.464, "wheelbase": 2.87, "length": 4.17, "width": 1.97, "track_width": 1.64, "track_height": 0.94,
+    "front_wing": 78, "rear_wing": 78, "chassis": 78, "bodywork": 78, "skirts": 78, "venturi": 78, "reliability": 78},
+    "CHS09": {"crew": "CRW09", "mass": 274.0, "weight_dist_front": 0.461, "wheelbase": 2.74, "length": 4.17, "width": 1.94, "track_width": 1.64, "track_height": 0.94,
+    "front_wing": 89, "rear_wing": 87, "chassis": 91, "bodywork": 94, "skirts": 97, "venturi": 97, "reliability": 85},
+    "CHS10": {"crew": "CRW10", "mass": 276.0, "weight_dist_front": 0.454, "wheelbase": 2.71, "length": 4.19, "width": 1.97, "track_width": 1.64, "track_height": 0.97,
+    "front_wing": 74, "rear_wing": 74, "chassis": 74, "bodywork": 74, "skirts": 74, "venturi": 74, "reliability": 74}
+  },
+  "entries": [
+    {"id": "CAR11", "crew": "CRW01", "driver": "D0001", "chassis": "CHS01", "engine": "ENG05", "transmission": "TRN01", "brakes": "BRK01"},
+    {"id": "CAR12", "crew": "CRW01", "driver": "D0002", "chassis": "CHS01", "engine": "ENG05", "transmission": "TRN01", "brakes": "BRK01"},
+    {"id": "CAR21", "crew": "CRW02", "driver": "D0003", "chassis": "CHS02", "engine": "ENG05", "transmission": "TRN02", "brakes": "BRK02"},
+    {"id": "CAR22", "crew": "CRW02", "driver": "D0004", "chassis": "CHS02", "engine": "ENG05", "transmission": "TRN02", "brakes": "BRK02"},
+    {"id": "CAR31", "crew": "CRW03", "driver": "D0005", "chassis": "CHS03", "engine": "ENG05", "transmission": "TRN03", "brakes": "BRK03"},
+    {"id": "CAR32", "crew": "CRW03", "driver": "D0006", "chassis": "CHS03", "engine": "ENG05", "transmission": "TRN03", "brakes": "BRK03"},
+    {"id": "CAR41", "crew": "CRW04", "driver": "D0007", "chassis": "CHS04", "engine": "ENG05", "transmission": "TRN04", "brakes": "BRK04"},
+    {"id": "CAR42", "crew": "CRW04", "driver": "D0008", "chassis": "CHS04", "engine": "ENG05", "transmission": "TRN04", "brakes": "BRK04"},
+    {"id": "CAR51", "crew": "CRW05", "driver": "D0009", "chassis": "CHS05", "engine": "ENG05", "transmission": "TRN05", "brakes": "BRK05"},
+    {"id": "CAR52", "crew": "CRW05", "driver": "D0010", "chassis": "CHS05", "engine": "ENG05", "transmission": "TRN05", "brakes": "BRK05"},
+    {"id": "CAR61", "crew": "CRW06", "driver": "D0011", "chassis": "CHS06", "engine": "ENG06", "transmission": "TRN06", "brakes": "BRK06"},
+    {"id": "CAR62", "crew": "CRW06", "driver": "D0012", "chassis": "CHS06", "engine": "ENG06", "transmission": "TRN06", "brakes": "BRK06"},
+    {"id": "CAR71", "crew": "CRW07", "driver": "D0013", "chassis": "CHS07", "engine": "ENG05", "transmission": "TRN05", "brakes": "BRK07"},
+    {"id": "CAR72", "crew": "CRW07", "driver": "D0014", "chassis": "CHS07", "engine": "ENG05", "transmission": "TRN05", "brakes": "BRK07"},
+    {"id": "CAR81", "crew": "CRW08", "driver": "D0015", "chassis": "CHS08", "engine": "ENG05", "transmission": "TRN05", "brakes": "BRK08"},
+    {"id": "CAR82", "crew": "CRW08", "driver": "D0016", "chassis": "CHS08", "engine": "ENG05", "transmission": "TRN05", "brakes": "BRK08"},
+    {"id": "CAR91", "crew": "CRW09", "driver": "D0017", "chassis": "CHS09", "engine": "ENG05", "transmission": "TRN05", "brakes": "BRK09"},
+    {"id": "CAR92", "crew": "CRW09", "driver": "D0018", "chassis": "CHS09", "engine": "ENG05", "transmission": "TRN05", "brakes": "BRK09"},
+    {"id": "CAR01", "crew": "CRW10", "driver": "D0019", "chassis": "CHS10", "engine": "ENG05", "transmission": "TRN05", "brakes": "BRK10"},
+    {"id": "CAR02", "crew": "CRW10", "driver": "D0020", "chassis": "CHS10", "engine": "ENG05", "transmission": "TRN05", "brakes": "BRK10"}
+  ]
+}

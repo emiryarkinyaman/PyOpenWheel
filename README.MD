@@ -203,5 +203,7 @@ For commercial licensing inquiries, contact [emiryaman@hacettepe.edu.tr](mailto:
 ## 📬 Contact
 
 - **Developer:** Emir Yarkın Yaman
+
 - **Email:** [emiryaman@hacettepe.edu.tr](mailto:emiryaman@hacettepe.edu.tr)
+
 *Disclaimer: This is an independent, noncommercial motorsport simulation project created for educational and portfolio purposes. Out of respect for trademark, copyright, and publicity rights, fictionalized names are used in place of real-world originals for all constructors, drivers, and engineering personnel. All other elements—including circuits, Grand Prix titles, and technical component specifications—are modeled directly on authentic open-wheel motorsport. This project is not affiliated with, endorsed by, or connected to any real-world motorsport governing bodies, championships, teams, sponsors, or individuals.*
